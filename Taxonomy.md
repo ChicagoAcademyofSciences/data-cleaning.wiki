@@ -1,0 +1,1 @@
+For specimens without a specific epithet, use “sp.” a la “Canus sp.”
