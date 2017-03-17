@@ -1,6 +1,3 @@
-
-[Arctos-Lookup-Master-Geography](https://github.com/ChicagoAcademyofSciences/data-cleaning)
-
-To batch process geography data from raw CHAS spreadsheets, trim whitespace and concatenate: continent,country,stateProvince,county,municipality. Use the geography lookup file to match to Arctos identities.
+Use the file [Arctos-Lookup-Master-Geography](https://github.com/ChicagoAcademyofSciences/data-cleaning) to process raw spreadsheet data and check for errors in OpenRefine. Prepare raw spreadsheet data for the lookup by trimming whitespace and concatenating like so: continent,country,stateProvince,county,municipality.
 
 Make sure that the most specific locality information is copied into the SPEC_LOC field, as this is what is used for georeferencing.
