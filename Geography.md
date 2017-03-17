@@ -1,3 +1,13 @@
+## Using the Arctos geography lookup
+
 Use the file [Arctos-Lookup-Master-Geography](https://github.com/ChicagoAcademyofSciences/data-cleaning) to process raw spreadsheet data and check for errors in OpenRefine. Prepare raw spreadsheet data for the lookup by trimming whitespace and concatenating like so: continent,country,stateProvince,county,municipality.
 
-Make sure that the most specific locality information is copied into the SPEC_LOC field, as this is what is used for georeferencing.
+## Adding higher geography to Arctos
+
+If you need to add a value for HIGHER_GEOG to Arctos, do so by cloning a similar value and editing to reflect your needs. Always include a reference, either from Wikipedia or Getty Thesaurus of Geographic Names. Adding a new island group or feature requires action from Dusty.
+
+## Making sure that geography data is maximized for georeferencing
+
+Georeferencing in Arctos is by locality, which is determined by unique combinations of HIGHER_GEOG and SPEC_LOC. Verbatim locality information exists on the specimen event level, and is not connected to an Arctos locality. Therefore, it is important to make sure that any information relevant to georeferencing is included in the SPEC_LOC field. For example, if the verbatim locality is "50 yards west of the left bank of the Des Plains River. Muddy." then the SPEC_LOC should be something like "50 yards west of left bank of Des Plains River."
+
+Cluster SPEC_LOC values as much as you can without losing information. Consider the scale of georeferencing when doing so. Each SPEC_LOC must be georeferenced individually, and will include a margin of error, so there may be times when it makes sense to combine otherwise unique SPEC_LOC values. For example, "approx. 101 feet S of 15th Street" and "approx. 100 feet S of 15th Street" are not spatially different enough to matter (for most but probably not all legacy data!)--these should both become "approx. 100 feet S. of 15th Street." Use your judgement and _always_ maintain verbatim locality values as they are written.
