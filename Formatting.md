@@ -1,1 +1,0 @@
-Return carriages are forbidden characters in most of Arctos. Search for and replace return carriages in Excel using ‘Ctrl+J’ (find box will look empty except for a tiny dot).
