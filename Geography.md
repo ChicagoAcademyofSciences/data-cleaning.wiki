@@ -1,6 +1,6 @@
 ## Using the Arctos geography lookup
 
-Use the file [Arctos-Lookup-Master-Geography](https://github.com/ChicagoAcademyofSciences/data-cleaning) to process raw spreadsheet data and check for errors in OpenRefine. Prepare raw spreadsheet data for the lookup by trimming whitespace and concatenating like so: continent,country,stateProvince,county,municipality.
+Use the file [Arctos-Lookup-Master-Geography](https://github.com/ChicagoAcademyofSciences/data-cleaning) to process raw spreadsheet data and check for errors in OpenRefine. Prepare raw spreadsheet data for the lookup by trimming whitespace and concatenating like so: *continent,country,stateProvince,county,municipality*.
 
 ## Adding higher geography to Arctos
 
