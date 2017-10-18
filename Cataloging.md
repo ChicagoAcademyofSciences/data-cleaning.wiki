@@ -5,3 +5,25 @@ During the Arctos migration process, duplicate catalog numbers were **(1)** phys
 ## FIC specimens
 
 FIC specimens were evaluated for any existing connections to accession records or other logical groupings prior to cataloging. If an accession could be determined, the specimen was cataloged under its accession number, e.g. "1969.14.1," and if an accession could not be determined it was cataloged under a [catch-all accession](https://github.com/ChicagoAcademyofSciences/data-cleaning/wiki/Accessions).
+
+## Applying catalog labels to newly cataloged specimens
+
+Specimens assigned a catalog number during the Arctos migration process need to have this number applied or attached to the physical specimen (see "[Accessions](https://github.com/ChicagoAcademyofSciences/data-cleaning/wiki/Accessions)" wiki for bulk accessions with specimens definitely included). Here is a summary of the status of doing so:
+
+| Collection | Status | Date Began | Date Complete | Notes |
+| --- | --- | --- | --- | --- |
+| Audio Visual |  |  |  |  |
+| Botany |  |  |  |  |
+| Entomology | in progress | 2017-09-15 |  | orders that HAVE catalog numbers attached: Diptera |
+| Geology |  |  |  |  |
+| Herpetology |  |  |  |  |
+| Ichthyology | complete | 2016-11-10 | 2016-11-10 |  |
+| Malacology |  |  |  |  |
+| Mammalogy | ready to begin |  |  |  |
+| Microscopy |  |  |  |  |
+| Models | complete | 2017-05-12 | 2017-09-30 |  |
+| Oology | complete | 2016-02-06 | 2017-08-01 | several mystery specimens remain unlabeled; need to return to |
+| Ornithology | in progress | 2016-11-03 |  | began with display mount cabinets |
+| Paleontology |  |  |  |  |
+| Scientific History | complete | N/A | N/A | all scientific history objects were previously cataloged |
+| Teaching |  |  |  |  |
