@@ -6,3 +6,4 @@ Specimens without a catalog number (FIC) or an original accession number posed a
 * Ichthyology, _[CHAS:Mamm]2016.6_
 * Models, _[CHAS:Mamm]2017.6_
 * Entomology, _[CHAS:Mamm]2017.10_
+* Malacology, _[CHAS:Mamm]2017.13_
