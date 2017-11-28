@@ -2,13 +2,14 @@ Specimens without a catalog number (FIC) or an original accession number posed a
 
 The catch-all accessions are:
 
+* Entomology, _[CHAS:Mamm]2017.10_
+* Ichthyology, _[CHAS:Mamm]2016.6_
+* Malacology, _[CHAS:Mamm]2017.13_
 * Mammalogy, _[CHAS:Mamm]2015.13_
+* Models, _[CHAS:Mamm]2017.2_
 * Oology, _[CHAS:Mamm]2016.2_
 * Ornithology, _[CHAS:Mamm]2016.5_
-* Ichthyology, _[CHAS:Mamm]2016.6_
-* Models, _[CHAS:Mamm]2017.6_
-* Entomology, _[CHAS:Mamm]2017.10_
-* Malacology, _[CHAS:Mamm]2017.13_
+* Scientific History, _[CHAS:Mamm]2017.3_
 
 Specimens in the Teaching Collection were assigned catalog numbers based on their acquisition. All CHAS acquisition numbers were assigned during or after 2015 and are formatted as "E"+[YYYY]+[alpha sequence], e.g. "E2017A" or "E2016B." The bulk acquisition for Teaching Collection specimens whose provenance was unknown is:
 
