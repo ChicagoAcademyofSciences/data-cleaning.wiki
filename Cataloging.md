@@ -1,6 +1,6 @@
 ## Specimens cataloged under their accession number
 
-During the Arctos migration process, specimens lacking a catalog number but having an accession number were assigned a new catalog number based on their accession. This mimics the format for newly accessioned and cataloged specimens. For example, specimens received in Accession #2007.2 would be cataloged as 2007.2.1, 2007.2.2, 2007.2.3, etc. 
+During the Arctos migration process, specimens lacking a catalog number but having an accession number were assigned a new catalog number based on their accession. This mimics the format for newly accessioned and cataloged specimens. For example, specimens received in Accession #2007.2 would be cataloged as 2007.2.1, 2007.2.2, 2007.2.3, etc. All catalog numbers assigned via this method should be trinomial.
 
 ## Duplicate catalog numbers
 
