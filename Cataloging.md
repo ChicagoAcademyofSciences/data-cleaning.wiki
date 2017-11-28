@@ -6,6 +6,10 @@ During the Arctos migration process, duplicate catalog numbers were **(1)** phys
 
 FIC specimens were evaluated for any existing connections to accession records or other logical groupings prior to cataloging. If an accession could be determined, the specimen was cataloged under its accession number, e.g. "1969.14.1," and if an accession could not be determined it was cataloged under a [catch-all accession](https://github.com/ChicagoAcademyofSciences/data-cleaning/wiki/Accessions).
 
+## Teaching Collection specimens
+
+Specimens in the Teaching Collection are always cataloged with a serial under their [acquisition number](https://github.com/ChicagoAcademyofSciences/data-cleaning/wiki/Accessions), e.g. E2017A.1, E2017A.2, E2017A.3, etc.
+
 ## Applying catalog labels to newly cataloged specimens
 
 Specimens assigned a catalog number during the Arctos migration process need to have this number applied or attached to the physical specimen (see "[Accessions](https://github.com/ChicagoAcademyofSciences/data-cleaning/wiki/Accessions)" wiki for bulk accessions with specimens definitely included). Here is a summary of the status of doing so:
