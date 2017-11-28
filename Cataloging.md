@@ -1,14 +1,14 @@
-## Specimens cataloged under their accession number
+## FIC specimens
 
-During the Arctos migration process, specimens lacking a catalog number but having an accession number were assigned a new catalog number based on their accession. This mimics the format for newly accessioned and cataloged specimens. For example, specimens received in Accession #2007.2 would be cataloged as 2007.2.1, 2007.2.2, 2007.2.3, etc. All catalog numbers assigned via this method should be trinomial.
+FIC specimens were evaluated for any existing connections to accession records or other logical groupings prior to cataloging. If an accession could be determined, the specimen was cataloged under its accession number, e.g. 1969.14.1 (see below). If an accession could not be determined it was cataloged under a [catch-all accession](https://github.com/ChicagoAcademyofSciences/data-cleaning/wiki/Accessions-and-Acquisitions).
+
+## Specimens cataloged under accession numbers
+
+During the Arctos migration process, specimens lacking a catalog number but having an accession number were assigned a new trinomial catalog number based on their accession, using the format *[YYYY].[Accession Number].[Catalog Sequence]*. For example, specimens received in ACCN #2007.2 would be cataloged as 2007.2.1, 2007.2.2, 2007.2.3, etc. For historic accessions where the year received is not part of the accession number, e.g. ACCN #3784, catalog numbers still include the year. For example, previously uncataloged specimens received in 1928 as part of ACCN #3784 would be assigned catalog numbers e.g. 1928.3784.1, 1928.3784.2, 1928.3784.3, etc.
 
 ## Duplicate catalog numbers
 
-During the Arctos migration process, duplicate catalog numbers were **(1)** physically verified to be true duplicates, rather than mistakes in transcription; **(2)** assigned a sequential suffix beginning with  “.1” (e.g. 3887.1, 3887.2…) where the “.1” always goes to the specimen that is most verifiable, either in the catalog book, accession records, etc.
-
-## FIC specimens
-
-FIC specimens were evaluated for any existing connections to accession records or other logical groupings prior to cataloging. If an accession could be determined, the specimen was cataloged under its accession number, e.g. "1969.14.1," and if an accession could not be determined it was cataloged under a [catch-all accession](https://github.com/ChicagoAcademyofSciences/data-cleaning/wiki/Accessions-and-Acquisitions).
+During the Arctos migration process, duplicate catalog numbers were **(1)** physically verified to be true duplicates, rather than mistakes in transcription; **(2)** assigned a sequential suffix beginning with  “.1” (e.g. 3887.1, 3887.2…) where the “.1” always goes to the specimen that is most verifiable, either in the catalog book, accession records, etc. Catalog numbers with suffixes to differentiate duplicates are always binomials, whereas catalog numbers assigned based on accession numbers (see above) are always trinomials.
 
 ## Teaching Collection specimens
 
@@ -27,7 +27,7 @@ Specimens assigned a catalog number during the Arctos migration process need to 
 | Herpetology |  |  |  |  |
 | Ichthyology | complete | 2016-11-10 | 2016-11-10 |  |
 | Malacology |  |  |  |  |
-| Mammalogy | ready to begin |  |  |  |
+| Mammalogy | in progress |  |  |  |
 | Microscopy |  |  |  |  |
 | Models | complete | 2017-05-12 | 2017-09-30 |  |
 | Oology | complete | 2016-02-06 | 2017-08-01 | several mystery specimens remain unlabeled; need to return to |
