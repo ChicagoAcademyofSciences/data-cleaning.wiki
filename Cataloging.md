@@ -27,7 +27,7 @@ Specimens assigned a catalog number during the Arctos migration process need to 
 | Herpetology |  |  |  |  |
 | Ichthyology | complete | 2016-11-10 | 2016-11-10 |  |
 | Malacology |  |  |  |  |
-| Mammalogy | in progress |  |  |  |
+| Mammalogy | complete | 2017-11-29 | 2017-11-29 |  |
 | Microscopy |  |  |  |  |
 | Models | complete | 2017-05-12 | 2017-09-30 |  |
 | Oology | complete | 2016-02-06 | 2017-08-01 | several mystery specimens remain unlabeled; need to return to |
