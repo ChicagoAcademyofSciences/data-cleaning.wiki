@@ -2,6 +2,7 @@ Specimens without a catalog number (FIC) or an original accession number posed a
 
 The catch-all accessions are:
 
+* Anthropology, _[CHAS:Mamm]2018.2_
 * Entomology, _[CHAS:Mamm]2017.10_
 * Ichthyology, _[CHAS:Mamm]2016.6_
 * Malacology, _[CHAS:Mamm]2017.13_
