@@ -2,4 +2,4 @@ In June 2015, The Chicago Academy of Sciences / Peggy Notebaert Nature Museum fo
 
 This repository and wiki document workflows and lessons learned during our ongoing process of migrating collections inventory data from Excel to Arctos.
 
-For the current status of CHAS data migration, please see the spreadsheet *CHAS_Inventory.xlxs* located on the Collections server in the Inventory directory.
+For the current status of CHAS data migration, please see the spreadsheet *InventorySpreadsheets_MasterList.xlxs* located on the Collections server in the Inventory directory.
