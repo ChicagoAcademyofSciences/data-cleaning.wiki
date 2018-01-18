@@ -1,10 +1,10 @@
 ## Using the Arctos geography lookup
 
-Use the file [Arctos-Lookup-Master-Geography](https://github.com/ChicagoAcademyofSciences/data-cleaning) to process raw spreadsheet data and check for errors in OpenRefine. Prepare raw spreadsheet data for the lookup by trimming whitespace and concatenating like so: *continent,country,stateProvince,county,municipality*.
+Use the file [Arctos-Lookup-Master-Geography](https://github.com/ChicagoAcademyofSciences/data-cleaning/tree/master/lookups) to process raw spreadsheet data and check for errors in OpenRefine. Prepare raw spreadsheet data for the lookup by trimming whitespace and concatenating like so: *continent,country,stateProvince,county,municipality*.
 
 ## Adding higher geography to Arctos
 
-If you need to add a value for HIGHER_GEOG to Arctos, do so by cloning a similar value and editing to reflect your needs. Always include a reference, either from Wikipedia or Getty Thesaurus of Geographic Names. Adding a new island group or feature requires action from Dusty.
+If you need to add a value for [HIGHER_GEOG](http://handbook.arctosdb.org/documentation/higher-geography.html) to Arctos, do so by cloning a similar value and editing to reflect your needs. Always include a reference, either from Wikipedia or Getty Thesaurus of Geographic Names. Adding a new island group or feature requires action from Dusty.
 
 ## Making sure that geography data is maximized for georeferencing
 
