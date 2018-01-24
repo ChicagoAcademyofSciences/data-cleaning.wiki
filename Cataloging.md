@@ -22,13 +22,14 @@ Specimens assigned a catalog number during the Arctos migration process need to 
 
 | Collection | Status | Date Began | Date Complete | Notes |
 | --- | --- | --- | --- | --- |
+| Anthropology |  |  |  |  |
 | Audio Visual |  |  |  |  |
 | Botany |  |  |  |  |
 | Entomology | in progress | 2017-09-15 |  | orders that HAVE catalog numbers attached: Diptera |
 | Geology |  |  |  |  |
 | Herpetology |  |  |  |  |
 | Ichthyology | complete | 2016-11-10 | 2016-11-10 |  |
-| Malacology |  |  |  |  |
+| Malacology | in progress | 2018-01-01 |  |  |
 | Mammalogy | complete | 2017-11-29 | 2017-11-29 |  |
 | Microscopy |  |  |  |  |
 | Models | complete | 2017-05-12 | 2017-09-30 |  |
