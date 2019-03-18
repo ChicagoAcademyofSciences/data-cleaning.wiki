@@ -8,7 +8,7 @@ CHAS collections frequently include numerous very old taxonomic names, many of w
 ## Discipline specific information
 
 ### Entomology collection (CHAS:Ento)
-Less systematic quality control has been done for the Entomology collection's taxonomy and identifications. The only immediately apparent issue is [A string identifications](http://handbook.arctosdb.org/documentation/identification.html#a-string-formula) linked to family-level taxonomy, because label data used abbreviated genus names and the correct genus has not yet been determined (e.g. [CHAS:Ento:10568.2](https://arctos.database.museum/guid/CHAS:Ento:10568.2)).
+Less systematic quality control has been done for the Entomology collection's taxonomy and identifications. The only immediately apparent issue is [A {string} identifications](http://handbook.arctosdb.org/documentation/identification.html#a-string-formula) linked to family-level taxonomy, because label data used abbreviated genus names and the correct genus has not yet been determined (e.g. [CHAS:Ento:10568.2](https://arctos.database.museum/guid/CHAS:Ento:10568.2)).
 
 There are also certain specimens with non-insect higher taxonomy (e.g. [CHAS:Ento:14469](https://arctos.database.museum/guid/CHAS:Ento:14469)) that are therefore not translated as insects to the data aggregators, but this is not systematic and might be due to homonym taxa in other clades. This will be resolved once Arctos supports [multiple classifications](https://github.com/ArctosDB/arctos/issues/1852) per taxon name.
 
