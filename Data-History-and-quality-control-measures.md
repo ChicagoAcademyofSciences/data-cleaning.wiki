@@ -1,0 +1,9 @@
+##Data History and quality control measures
+
+Once migrated, each collection dataset is exclusively managed within Arctos. Initiatives below improved data quality and discoverability of CHAS data on Arctos.
+
+
+### Oology collection (CHAS:Egg)
+The oology collection's event data appear to have been loaded in stages to capture raw label/inventory data and georeferences that we assigned by an intern in July 2016. This stepwise migration created two specimen events for certain egg specimens and, subsequently, eggs with two events appeared twice in data aggregator datasets (e.g. GBIF, iDigBio). To rectify this, an intern verified event data on Arctos using archived egg cards in Oct 2019 - May 2020, unaccepting invalid or duplicate spatial data and updating database records with any missing collecting data from the egg cards. Her workflow is recorded [here](https://github.com/ChicagoAcademyofSciences/data-cleaning/blob/master/workflows/egg-quality-control.markdown) and can be found on the collections server at /Inventory/Oology/Egg-event-QC. After she rectified all duplicate specimen events, she went on to verify, update, and add georeferencing for the remainder of the egg collection. However, her project was interrupted by the COVID-19 pandemic museum shutdown and should be resumed by future interns.
+
+The CHAS:Bird and Mamm datasets experienced similar event duplication and/or spatial data migration issues related to georeferencing, but these issues were much more easily rectified using programmatic tools because the event duplication for these collections was more systematic with fewer inexplicable exceptions and patterns. These two datasets would benefit from further ground truthing against label data, but for now, the overall data health for Bird and Mamm appears to be good.
