@@ -1,6 +1,6 @@
 ## Data History and quality control measures
 
-Once migrated, each collection dataset is exclusively managed within Arctos. Initiatives below improved data quality and discoverability of CHAS data on Arctos.
+Once migrated, each collection dataset is exclusively managed within Arctos. Initiatives below improved data quality and discoverability of CHAS data on Arctos and data aggregators.
 
 
 ### Oology collection (CHAS:Egg)
